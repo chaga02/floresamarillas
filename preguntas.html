@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Preguntas</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <h2>Preguntas para Andreita</h2>
+    <p>Responde estas preguntas con mucho amor.</p>
+    <form id="quizForm">
+        <fieldset>
+            <legend>¿Dónde fue nuestro primer beso?</legend>
+            <label><input type="radio" name="beso" value="parque"> En el parque</label><br>
+            <label><input type="radio" name="beso" value="cine"> En el cine</label><br>
+            <label><input type="radio" name="beso" value="plaza"> En una discoteca</label><br>
+            <label><input type="radio" name="beso" value="playa"> En la playa</label>
+        </fieldset>
+
+        <fieldset>
+            <legend>¿Cuándo es mi cumpleaños?</legend>
+            <label><input type="radio" name="cumple" value="enero"> Enero</label><br>
+            <label><input type="radio" name="cumple" value="marzo"> Marzo</label><br>
+            <label><input type="radio" name="cumple" value="junio"> Junio</label><br>
+            <label><input type="radio" name="cumple" value="septiembre"> Septiembre</label>
+        </fieldset>
+
+        <fieldset>
+            <legend>¿En qué universidad estudié?</legend>
+            <label><input type="radio" name="universidad" value="catolica"> Universidad de Lima</label><br>
+            <label><input type="radio" name="universidad" value="nacional"> Universidad del Pacifico</label><br>
+            <label><input type="radio" name="universidad" value="privada"> Universidad Nacional de Ingeniería</label><br>
+            <label><input type="radio" name="universidad" value="tecnica"> Universidad Técnologia del Peru</label>
+        </fieldset>
+
+        <fieldset>
+            <legend>¿Cuál fue la comida que no me gustó en Bolivia?</legend>
+            <label><input type="radio" name="comida" value="salteñas"> Salteñas</label><br>
+            <label><input type="radio" name="comida" value="picante"> Picante</label><br>
+            <label><input type="radio" name="comida" value="sopa"> Pique Macho</label><br>
+            <label><input type="radio" name="comida" value="pescado"> Parrila</label>
+        </fieldset>
+
+        <fieldset>
+            <legend>¿Cuándo fue el día que te pedí para ser enamorados?</legend>
+            <label><input type="radio" name="enamorados" value="enero"> 12 de abril</label><br>
+            <label><input type="radio" name="enamorados" value="febrero"> 15 de febrero</label><br>
+            <label><input type="radio" name="enamorados" value="marzo"> 15 de abril</label><br>
+            <label><input type="radio" name="enamorados" value="abril"> 14 de marzo</label>
+        </fieldset>
+
+        <fieldset>
+            <legend>¿Qué día es mi cumpleaños?</legend>
+            <label><input type="radio" name="cumpleDia" value="5"> 5</label><br>
+            <label><input type="radio" name="cumpleDia" value="10"> 10</label><br>
+            <label><input type="radio" name="cumpleDia" value="15"> 15</label><br>
+            <label><input type="radio" name="cumpleDia" value="20"> 20</label>
+        </fieldset>
+
+        <button type="submit">Enviar respuestas</button>
+    </form>
+
+    <div id="results" style="margin-top:20px;"></div>
+    <div id="rewardArea" class="reward-area" style="display:none; margin-top: 24px;">
+        <a class="reward-button" href="premio.html">Reclama tu premio</a>
+    </div>
+
+    <button onclick="location.href='index.html'">Volver al inicio</button>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
